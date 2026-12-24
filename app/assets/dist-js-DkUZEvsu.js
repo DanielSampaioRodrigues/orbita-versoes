@@ -1,1 +1,0 @@
-import{h as e}from"./index-Btkrjyy5.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

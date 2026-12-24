@@ -1,0 +1,1 @@
+import{h as e}from"./index-BFcSVCPv.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
